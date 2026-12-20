@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://obinna-muonanu.github.io/sitemap.xml
